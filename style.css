@@ -1,0 +1,67 @@
+:root {
+  color-scheme: light dark;
+  --surface: #f4ede0;
+  --text: #1f1a15;
+  --muted: #5f5446;
+  --link: #a3301c;
+  --line: #cdbfa6;
+  --fill: #f0dfa8;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --surface: #15110d;
+    --text: #eee5d4;
+    --muted: #ac9e89;
+    --link: #e8806a;
+    --line: #4a4036;
+    --fill: #3a2e14;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--surface);
+  color: var(--text);
+  font: 1.0625rem/1.6 Georgia, 'Times New Roman', serif;
+  overflow-wrap: break-word;
+}
+
+main {
+  max-width: 38rem;
+  margin: 0 auto;
+  padding: 1.25rem 1.25rem 3rem;
+}
+
+h1 {
+  font-size: 1.6rem;
+  line-height: 1.25;
+}
+
+h2 {
+  font-size: 1.2rem;
+  line-height: 1.3;
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+a {
+  color: var(--link);
+}
+
+li {
+  margin-bottom: 0.4rem;
+}
+
+.meta {
+  color: var(--muted);
+}
+
+/* Поле, яке чекає даних власника. */
+.unfilled {
+  background: var(--fill);
+  color: var(--text);
+  outline: 1px dashed currentColor;
+  padding: 0 0.2em;
+}
